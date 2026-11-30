@@ -10,6 +10,8 @@ This repository is used to host SDK artifacts & dSYMs for [KeyboardKit][Reposito
 
 This repository is also used to host XCFramework artifacts for KeyboardKit plugins.
 
+This repository also hosts the binaries of [KeyboardKit for Android][Android-Repository], which have the same versions as the iOS SDK. They are attached to the release with the same version, and apps resolve them with Gradle, as described in the [KeyboardKit for Android][Android-Repository] repository.
+
 
 ## Website
 
@@ -19,6 +21,8 @@ The [KeyboardKit website][Website] has information about the SDK, a blog with th
 ## Project
 
 The [KeyboardKit repository][Repository] has a Swift Package that can be used to create keyboard apps for all Apple platforms.
+
+The [KeyboardKit for Android repository][Android-Repository] describes how to create keyboard apps for Android.
 
 
 ## Contact
@@ -34,6 +38,7 @@ Feel free to reach out if you have any questions:
 [Email]: mailto:info@keyboardkit.com
 [Website]: https://keyboardkit.com
 [Repository]: https://github.com/keyboardkit/keyboardkit
+[Android-Repository]: https://github.com/keyboardkit/keyboardkit-android
 
 [Binaries-Repo]: https://github.com/keyboardkit/KeyboardKit-Binaries/
 [Documentation]: https://docs.keyboardkit.com
